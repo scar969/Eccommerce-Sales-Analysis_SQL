@@ -1,6 +1,5 @@
 # Eccommerce-Sales-Analysis_SQL
 E-commerce sales data analysis using SQL to extract business insights.
-# E-Commerce Sales Analysis Using SQL
 
 ## Project Overview
 This project focuses on analyzing e-commerce sales data using SQL to extract meaningful business insights and understand sales performance.
